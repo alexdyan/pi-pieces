@@ -1,3 +1,7 @@
+ <h1 align="center">
+  <a href="https://pi-pieces.pages.dev/">Click here to explore Pi Pieces!</a>
+</h1>
+
 # sv
 
 Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
